@@ -1,4 +1,5 @@
 The code in this repository has been applied on the following research papers:
 
+* Sanz-Cruzado, J., Castells, P. Information Retrieval Models for Contact Recommendation in Social Networks. 41st European Conference on Information Retrieval (ECIR 2019). Cologne, Germany, April 2019. Full paper (to be published)
 * Sanz-Cruzado, J., Castells, P. Contact Recommendations in Social Networks. In: S. Berkovsky, I. Cantador, D. Tikk (Eds.): Collaborative Recommendations: Algorithms, Practical Challenges and Applications. World Scientific Publishing, November 2018. ISBN: 978-981-3275-35-5, pp. 519-570. DOI: https://doi.org/10.1142/9789813275355_0016
 * Sanz-Cruzado, J., Castells, P. Enhancing Structural Diversity in Social Networks by Recommending Weak Ties. 12th ACM Conference on Recommender Systems (RecSys 2018). Vancouver, Canada, October 2018, pp. 233-240. DOI: https://doi.org/10.1145/3240323.3240371
